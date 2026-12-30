@@ -1,0 +1,509 @@
+/* Hairline Structural Sections — Zero Nested Cards */
+.section-rule {
+  border-top: 1px solid var(--hairline);
+  padding-top: 28px;
+  margin-top: 32px;
+}
+
+.page-hero {
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--hairline);
+  margin-bottom: 24px;
+}
+
+.hero-kicker {
+  font-size: 13px;
+  color: var(--accent);
+  font-weight: 600;
+  margin-bottom: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 8px;
+}
+
+.search-input-wrap input::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.hero-lead {
+  font-family: var(--font-reading);
+  font-size: calc(var(--body-size) * 1.02);
+  color: var(--ink-secondary);
+  line-height: 1.75;
+  max-width: 66ch;
+  margin-top: 12px;
+  margin-bottom: 0;
+}
+
+/* Signature Element: 1989 Chronological Pulse Bar */
+.archive-pulse-panel {
+  background: var(--bg-surface);
+  border: 1px solid var(--hairline);
+  border-radius: var(--radius-outer);
+  padding: 20px;
+  margin: 24px 0;
+}
+
+.pulse-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.pulse-bars {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+@media (max-width: 640px) {
+  .pulse-bars {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.pulse-phase-btn {
+  text-align: left;
+  padding: 12px;
+  border-radius: var(--radius-inner);
+  background: var(--bg-canvas);
+  border: 1px solid var(--hairline);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.pulse-meter-track {
+  height: 5px;
+  border-radius: 3px;
+  background: var(--bg-inset);
+  overflow: hidden;
+}
+
+.pulse-meter-fill {
+  height: 100%;
+  background: var(--accent);
+  border-radius: 3px;
+}
+
+/* Buttons */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 20px;
+  border-radius: 10px;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-size: 14.5px;
+  font-weight: 600;
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: 10px;
+  background: var(--bg-surface);
+  border: 1px solid var(--hairline-strong);
+  color: var(--ink-primary);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 40px;
+  padding: 0 12px;
+  border-radius: 8px;
+  color: var(--ink-secondary);
+  font-size: 14px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .btn-primary:hover {
+    opacity: 0.92;
+  }
+  .btn-secondary:hover {
+    background: var(--bg-inset);
+  }
+  .btn-ghost:hover {
+    background: var(--bg-inset);
+    color: var(--ink-primary);
+  }
+}
+
+/* Archival Ledger List (Preferred over dense card grids) */
+.ledger-list {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--hairline);
+}
+
+.ledger-row {
+  width: 100%;
+  text-align: left;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 8px;
+  border-bottom: 1px solid var(--hairline);
+  transition: background-color 140ms var(--ease-out), transform 120ms var(--ease-out);
+}
+
+.ledger-row:active {
+  transform: scale(0.99);
+  background: var(--bg-inset);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .ledger-row:hover {
+    background: var(--bg-surface);
+  }
+}
+
+.ledger-index {
+  width: 48px;
+  flex-shrink: 0;
+  font-size: 13px;
+  color: var(--ink-muted);
+  font-variant-numeric: tabular-nums;
+  padding-top: 2px;
+}
+
+.ledger-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.ledger-title {
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--ink-primary);
+  line-height: 1.35;
+}
+
+.ledger-desc {
+  font-size: 13.5px;
+  color: var(--ink-secondary);
+  margin-top: 4px;
+  line-height: 1.55;
+}
+
+.ledger-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+  font-size: 12px;
+  color: var(--ink-muted);
+}
+
+/* Editorial Two-Column Grid (Clean Flat Surface, No Nested Cards) */
+.editorial-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+@media (min-width: 680px) {
+  .editorial-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.editorial-grid-3 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+@media (min-width: 680px) {
+  .editorial-grid-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1080px) {
+  .editorial-grid-3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.archive-sheet {
+  text-align: left;
+  width: 100%;
+  background: var(--bg-surface);
+  border: 1px solid var(--hairline);
+  border-radius: 12px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Badges & Epistemic Source Tags */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+.badge-primary {
+  background: var(--badge-primary-bg);
+  color: var(--badge-primary-fg);
+}
+.badge-memoir {
+  background: var(--badge-memoir-bg);
+  color: var(--badge-memoir-fg);
+}
+.badge-academic {
+  background: var(--badge-academic-bg);
+  color: var(--badge-academic-fg);
+}
+.badge-declassified {
+  background: var(--badge-declassified-bg);
+  color: var(--badge-declassified-fg);
+}
+.badge-media {
+  background: var(--badge-media-bg);
+  color: var(--badge-media-fg);
+}
+.badge-unverified {
+  background: var(--badge-unverified-bg);
+  color: var(--badge-unverified-fg);
+}
+.badge-accent {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+/* Filter Chip Bar */
+.chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.tab-chip {
+  min-height: 36px;
+  padding: 0 14px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--hairline);
+  background: var(--bg-surface);
+  color: var(--ink-secondary);
+  font-size: 13.5px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.tab-chip.is-active {
+  background: var(--ink-primary);
+  color: var(--bg-canvas);
+  border-color: var(--ink-primary);
+  font-weight: 600;
+}
+
+/* Long-Form Historical Reading Typography */
+.prose {
+  font-family: var(--font-reading);
+  font-size: var(--body-size);
+  line-height: var(--body-lh);
+  color: var(--ink-primary);
+  max-width: 68ch;
+}
+
+.prose h2 {
+  margin-top: 2em;
+  margin-bottom: 0.7em;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--hairline);
+}
+
+.prose h3 {
+  margin-top: 1.5em;
+  margin-bottom: 0.5em;
+}
+
+.prose p {
+  margin-bottom: 1.15em;
+}
+
+.prose blockquote,
+.callout-box {
+  margin: 1.25em 0;
+  padding: 14px 18px;
+  background: var(--bg-inset);
+  border-left: 3px solid var(--accent);
+  border-radius: 0 8px 8px 0;
+  font-size: 0.95em;
+  color: var(--ink-primary);
+}
+
+.callout-neutral {
+  border-left-color: var(--ink-muted);
+}
+
+/* Timeline Layout */
+.timeline-list {
+  position: relative;
+  padding-left: 22px;
+  border-left: 1px solid var(--hairline-strong);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.timeline-node {
+  position: relative;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--hairline);
+}
+
+.timeline-dot {
+  position: absolute;
+  left: -28px;
+  top: 6px;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: var(--bg-canvas);
+  border: 2px solid var(--ink-muted);
+}
+
+.timeline-dot.is-major {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+/* Portrait Monogram (Museum Archival Plate) */
+.archival-plate {
+  width: 56px;
+  height: 56px;
+  border-radius: 10px;
+  background: var(--bg-inset);
+  border: 1px solid var(--hairline-strong);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-family: var(--font-serif);
+}
+
+.archival-plate-lg {
+  width: 76px;
+  height: 76px;
+  border-radius: 14px;
+}
+
+/* Search Input */
+.search-input-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background: var(--bg-surface);
+  border: 1px solid var(--hairline-strong);
+  border-radius: 12px;
+  padding: 0 14px;
+  min-height: 48px;
+}
+
+.search-input-wrap input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  color: var(--ink-primary);
+  font-size: 16px;
+  padding: 10px 8px;
+  outline: none;
+}
+
+/* Note Textarea */
+.note-textarea {
+  width: 100%;
+  min-height: 110px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--hairline-strong);
+  background: var(--bg-canvas);
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.6;
+  resize: vertical;
+}
+
+/* Map Canvas */
+.map-frame {
+  background: var(--bg-surface);
+  border: 1px solid var(--hairline);
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.map-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Utility */
+.meta-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  color: var(--ink-muted);
+}
+
+.divider-line {
+  height: 1px;
+  background: var(--hairline);
+  margin: 20px 0;
+  border: none;
+}
+
+.empty-state {
+  padding: 40px 20px;
+  text-align: center;
+  color: var(--ink-muted);
+  border: 1px dashed var(--hairline-strong);
+  border-radius: 12px;
+}
+
+.offline-banner {
+  background: var(--bg-inset);
+  border-bottom: 1px solid var(--hairline);
+  padding: 8px 16px;
+  font-size: 13px;
+  color: var(--ink-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}

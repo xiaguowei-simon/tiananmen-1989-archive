@@ -1,0 +1,113 @@
+:root {
+  /* Paper & Ink Editorial — Light Mode (Archival Cotton Paper) */
+  --bg-canvas: #F5F2EB;
+  --bg-surface: #FAF8F3;
+  --bg-inset: #ECE7DC;
+  --bg-elevated: #FFFDF9;
+  --ink-primary: #1C1B19;
+  --ink-secondary: #57534C;
+  --ink-muted: #787268;
+  --accent: #8E2420;
+  --accent-soft: rgba(142, 36, 32, 0.10);
+  --accent-ink: #FAF8F3;
+  --hairline: rgba(28, 27, 25, 0.11);
+  --hairline-strong: rgba(28, 27, 25, 0.22);
+
+  /* Glass chrome only (floating dock & sticky top bar) */
+  --glass-bg: rgba(245, 242, 235, 0.80);
+  --glass-rim: rgba(255, 255, 255, 0.65);
+  --glass-border: rgba(28, 27, 25, 0.11);
+  --glass-shadow: 0 10px 30px rgba(28, 27, 25, 0.08), 0 1px 2px rgba(28, 27, 25, 0.05);
+
+  /* Mineral source-type badges (low saturation, museum archival) */
+  --badge-primary-bg: rgba(54, 70, 82, 0.10);
+  --badge-primary-fg: #2C3D4A;
+  --badge-memoir-bg: rgba(124, 86, 41, 0.11);
+  --badge-memoir-fg: #6E4A20;
+  --badge-academic-bg: rgba(46, 82, 69, 0.11);
+  --badge-academic-fg: #244639;
+  --badge-declassified-bg: rgba(107, 47, 59, 0.11);
+  --badge-declassified-fg: #632834;
+  --badge-media-bg: rgba(74, 77, 82, 0.10);
+  --badge-media-fg: #3E4147;
+  --badge-unverified-bg: rgba(133, 93, 30, 0.13);
+  --badge-unverified-fg: #765015;
+
+  /* Typography */
+  --font-serif: 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', 'STSong', 'SimSun', Georgia, serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', system-ui, sans-serif;
+  --font-reading: var(--font-sans);
+  --body-size: 16px;
+  --body-lh: 1.78;
+
+  /* Motion (Emil Kowalski physical easing) */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+
+  /* Concentric Radii */
+  --radius-outer: 16px;
+  --radius-inner: 10px;
+  --radius-pill: 999px;
+
+  /* Layout */
+  --sidebar-width: 268px;
+  --topbar-height: 54px;
+  --dock-height: 62px;
+  --content-max: 1120px;
+  --reading-max: 720px;
+}
+
+[data-theme='dark'] {
+  /* Archival Reading Room — Neutral Obsidian (Zero Blue Bias) */
+  --bg-canvas: #111110;
+  --bg-surface: #181816;
+  --bg-inset: #22211E;
+  --bg-elevated: #272622;
+  --ink-primary: #EFECE4;
+  --ink-secondary: #ABA498;
+  --ink-muted: #7F796F;
+  --accent: #C74E47;
+  --accent-soft: rgba(199, 78, 71, 0.16);
+  --accent-ink: #FAF8F3;
+  --hairline: rgba(239, 236, 228, 0.10);
+  --hairline-strong: rgba(239, 236, 228, 0.20);
+
+  --glass-bg: rgba(24, 24, 22, 0.82);
+  --glass-rim: rgba(255, 255, 255, 0.08);
+  --glass-border: rgba(239, 236, 228, 0.10);
+  --glass-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+
+  --badge-primary-bg: rgba(140, 165, 184, 0.16);
+  --badge-primary-fg: #B8CDD9;
+  --badge-memoir-bg: rgba(209, 161, 102, 0.16);
+  --badge-memoir-fg: #E0BD8E;
+  --badge-academic-bg: rgba(126, 179, 158, 0.16);
+  --badge-academic-fg: #A8D4C2;
+  --badge-declassified-bg: rgba(207, 130, 145, 0.17);
+  --badge-declassified-fg: #E0ABB6;
+  --badge-media-bg: rgba(173, 177, 184, 0.14);
+  --badge-media-fg: #C5C8CE;
+  --badge-unverified-bg: rgba(214, 169, 92, 0.18);
+  --badge-unverified-fg: #E5C282;
+}
+
+[data-font-size='sm'] {
+  --body-size: 14.5px;
+}
+[data-font-size='md'] {
+  --body-size: 16px;
+}
+[data-font-size='lg'] {
+  --body-size: 18px;
+}
+[data-font-size='xl'] {
+  --body-size: 20px;
+}
+
+[data-reading-font='serif'] {
+  --font-reading: var(--font-serif);
+}
+[data-reading-font='sans'] {
+  --font-reading: var(--font-sans);
+}
